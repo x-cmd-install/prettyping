@@ -35,7 +35,7 @@ Total: **854** lines of code across **3** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,285 · **Forks**: 80 · **Open issues**: 26 · **Contributors**: 8
+- **Stars**: 1,286 · **Forks**: 80 · **Open issues**: 26 · **Contributors**: 8
 
 ## Totals (cumulative)
 
@@ -45,12 +45,28 @@ Total: **854** lines of code across **3** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-05 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 360d | 2025-12-07 | 0 | 0 | 3 | 0 | 2 | 0 |
-| last720d | 2024-12-12 | 1 | 1 | 7 | 0 | 3 | 6 |
+| 30d | 2026-11-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-07 | 0 | 0 | 2 | 0 | 1 | 0 |
+| 360d | 2025-12-09 | 0 | 0 | 3 | 0 | 2 | 0 |
+| last720d | 2024-12-14 | 1 | 1 | 7 | 0 | 3 | 6 |
+
+## Distribution status
+
+Reported by **56** distros on [repology.org](https://repology.org/project/prettyping). **27** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.1.0` | ✅ latest |
+| Debian 14 | `1.1.0` | ✅ latest |
+| Debian 13 | `1.0.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.0.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.0.1` | ⚠️ outdated |
+| Arch | `1.1.0` | ✅ latest |
+| Homebrew | `1.1.0` | ✅ latest |
+| Fedora rawhide | `1.1.0` | ✅ latest |
+| Nix unstable | `1.1.0` | ✅ latest |
 
 ## Improve this data
 
@@ -61,4 +77,4 @@ Install metadata for prettyping lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:56:15Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:16:47Z._
