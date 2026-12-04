@@ -1,3 +1,53 @@
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: prettyping
+  binnames:
+    - prettyping
+  visiblename: prettyping
+  version: 1.0.1
+  origversion: 1.0.1-1.1
+  status: outdated
+  maintainers:
+    - viflythink@gmail.com
+  categories:
+    - misc
+- repo: parrot
+  subrepo: parrot/main
+  srcname: prettyping
+  binnames:
+    - prettyping
+  visiblename: prettyping
+  version: 1.0.1
+  origversion: 1.0.1-1.1
+  status: outdated
+  maintainers:
+    - viflythink@gmail.com
+  categories:
+    - misc
+- repo: pardus_21
+  subrepo: main
+  srcname: prettyping
+  binnames:
+    - prettyping
+  visiblename: prettyping
+  version: 1.0.1
+  origversion: 1.0.1-1.1
+  status: outdated
+  maintainers:
+    - viflythink@gmail.com
+  categories:
+    - misc
+- repo: nix_stable_25_05
+  srcname: prettyping
+  visiblename: prettyping
+  version: 1.0.1
+  origversion: null
+  status: outdated
+  summary: Wrapper around the standard ping tool with the objective of making the output prettier, more colorful, more compact, and easier to read
+  maintainers:
+    - kenny@machinesung.com
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: prettyping
@@ -136,46 +186,6 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-misc
-- repo: fedora_39
-  subrepo: release
-  srcname: prettyping
-  binnames:
-    - prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: 1.0.1-12.fc39
-  status: outdated
-  summary: Compact, colorful ping tool for your terminal
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: prettyping
-  binnames:
-    - prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: 1.0.1-1.1
-  status: outdated
-  maintainers:
-    - viflythink@gmail.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: prettyping
-  binnames:
-    - prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: 1.0.1-1.1
-  status: outdated
-  maintainers:
-    - viflythink@gmail.com
-  categories:
-    - misc
 - repo: fedora_40
   subrepo: release
   srcname: prettyping
@@ -185,20 +195,6 @@
   version: 1.0.1
   origversion: 1.0.1-14.fc40
   status: outdated
-  summary: Compact, colorful ping tool for your terminal
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: release
-  srcname: prettyping
-  binnames:
-    - prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: 1.0.1-15.fc41
-  status: legacy
   summary: Compact, colorful ping tool for your terminal
   licenses:
     - MIT
@@ -218,14 +214,14 @@
     - MIT
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: prettyping
   binnames:
     - prettyping
   visiblename: prettyping
   version: 1.0.1
-  origversion: 1.0.1-16.fc42
+  origversion: 1.0.1-15.fc41
   status: legacy
   summary: Compact, colorful ping tool for your terminal
   licenses:
@@ -241,6 +237,20 @@
   version: 1.1.0
   origversion: 1.1.0-1.fc42
   status: newest
+  summary: Compact, colorful ping tool for your terminal
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_42
+  subrepo: release
+  srcname: prettyping
+  binnames:
+    - prettyping
+  visiblename: prettyping
+  version: 1.0.1
+  origversion: 1.0.1-16.fc42
+  status: legacy
   summary: Compact, colorful ping tool for your terminal
   licenses:
     - MIT
@@ -274,6 +284,19 @@
     - MIT
   categories:
     - Unspecified
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: prettyping
+  binnames:
+    - prettyping
+  visiblename: prettyping
+  version: 1.0.1
+  origversion: 1.0.1-1.1
+  status: outdated
+  maintainers:
+    - viflythink@gmail.com
+  categories:
+    - universe/misc
 - repo: fedora_45
   subrepo: release
   srcname: prettyping
@@ -430,17 +453,6 @@
     - kenny@machinesung.com
   licenses:
     - MIT
-- repo: nix_stable_25_05
-  srcname: prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: null
-  status: outdated
-  summary: Wrapper around the standard ping tool with the objective of making the output prettier, more colorful, more compact, and easier to read
-  maintainers:
-    - kenny@machinesung.com
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
   srcname: prettyping
   visiblename: prettyping
@@ -463,6 +475,17 @@
     - kenny@machinesung.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: prettyping
+  visiblename: prettyping
+  version: 1.1.0
+  origversion: null
+  status: newest
+  summary: Wrapper around the standard ping tool with the objective of making the output prettier, more colorful, more compact, and easier to read
+  maintainers:
+    - kenny@machinesung.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: prettyping
   visiblename: prettyping
@@ -474,30 +497,6 @@
     - kenny@machinesung.com
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
-  srcname: prettyping
-  binname: prettyping
-  visiblename: prettyping
-  version: 1.1.0
-  origversion: 1:1.1.0-1
-  status: newest
-  summary: A ping wrapper making the output prettier, more colorful, more compact, and easier to read.
-  licenses:
-    - MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: prettyping
-  binnames:
-    - prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: 1.0.1-1.1
-  status: outdated
-  maintainers:
-    - viflythink@gmail.com
-  categories:
-    - misc
 - repo: pkgsrc_2026_2
   srcname: net/prettyping
   binname: prettyping
@@ -609,19 +608,6 @@
     - thibaut.notteboom@gmail.com
   categories:
     - network
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: prettyping
-  binnames:
-    - prettyping
-  visiblename: prettyping
-  version: 1.0.1
-  origversion: 1.0.1-1.1
-  status: outdated
-  maintainers:
-    - viflythink@gmail.com
-  categories:
-    - universe/misc
 - repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: prettyping
